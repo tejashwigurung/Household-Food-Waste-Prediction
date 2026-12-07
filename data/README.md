@@ -12,6 +12,27 @@ This project uses the U.S. Household Food Waste Tracking Data (2021–2025), obt
 - **Original File:** Data through July 2025.csv
 - **Data Source:** [Environmental Data Initiative](https://portal.edirepository.org/nis/mapbrowse?packageid=edi.1388.3)
 
+## Dataset Summary
+
+- **Number of Records:** 9,899
+- **Number of Variables:** 84
+- **Data Coverage:** 2021–2025
+- **File Format:** CSV
+
+## Dataset Preview
+
+The following table presents selected variables from the original dataset relevant to the project's research questions.
+
+| Household Size | Grocery Shopping Frequency | Meals Prepared at Home (%) | Total Food Waste (g) |
+|---|---|---:|---:|
+| 3+ | Weekly | 40 | 2217 |
+| 2 | Weekly | 60 | 1648 |
+| 3+ | More than once a week | 50 | 775 |
+
+The preview displays selected values from the first three records. Column headings and category labels have been formatted for readability. The original dataset remains unchanged.
+
+[Download Original Dataset](Data%20through%20July%202025.csv)
+
 ## License and Attribution
 
 The original dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
