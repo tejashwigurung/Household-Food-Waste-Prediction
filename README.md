@@ -73,10 +73,17 @@ This project aims to provide a better understanding of household food waste patt
 - Final project report
 - References and documentation
 
+## Repository Structure
+
+- `Data/` – Dataset and dataset documentation.
+- `Graph/` – Graphs and visualizations (in progress).
+- `Codes/` – Python notebooks and model implementation (in progress).
+- [Final Report Draft](Tejashwi_Gurung_Final_Report_Draft.docx) – Project report draft.
+
 ## References
 
 - Roe, B. (2026). *U.S. household food waste tracking data 2021–2025* (Version 3). Environmental Data Initiative. https://doi.org/10.6073/pasta/0709368e532bbb00a5da318251f959d7
 
 ## Project Status
 
-The project is currently in progress. The complete analysis, source code, and final report will be published upon completion.
+The project is currently in progress. The dataset and report draft have been uploaded. Data analysis, visualizations, model implementation, and final results will be added upon completion.
