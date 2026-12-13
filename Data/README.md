@@ -37,7 +37,7 @@ The preview displays selected values from the first three records. Column headin
 
 The original dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Full credit is given to the original dataset creator. The raw dataset will be preserved in its original form, and any data cleaning or preprocessing will be documented separately in the project notebook.
+Full credit is given to the original dataset creator. The raw dataset has been preserved in its original form, and all data cleaning and preprocessing are documented separately in the project notebook.
 
 ## Citation
 
